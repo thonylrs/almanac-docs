@@ -24,4 +24,4 @@ Duplicate the theme first. Code changes are not covered by theme support and are
 ## Support
 Support covers bugs in the theme and questions about its features. Customization, app integration and update migration are not included.
 
-TODO: link to the support contact form and support email.
+Contact us through the [Almanac support form](https://form.jotform.com/263366583670062). Include your store URL and, if you can, a screenshot. We reply within 2 business days.
