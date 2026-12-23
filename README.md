@@ -1,6 +1,6 @@
-# Almanac theme documentation
+# Perennial theme documentation
 
-Almanac is a theme for plant nurseries, seed merchants, houseplant shops, kitchen garden suppliers and florists. Its main feature is a twelve-month season calendar that shows when to sow, plant, enjoy flowers and receive each product.
+Perennial is a theme for plant nurseries, seed merchants, houseplant shops, kitchen garden suppliers and florists. Its main feature is a twelve-month season calendar that shows when to sow, plant, enjoy flowers and receive each product.
 
 - [Plant data: the metafields to create](metafields.md)
 - [Sections](sections.md)
@@ -10,7 +10,7 @@ Almanac is a theme for plant nurseries, seed merchants, houseplant shops, kitche
 
 ## Install the theme
 
-1. Add Almanac to your store from the Shopify Theme Store. It appears in **Online Store > Themes** as an unpublished theme.
+1. Add Perennial to your store from the Shopify Theme Store. It appears in **Online Store > Themes** as an unpublished theme.
 2. Select **Customize** to open the theme editor. Your live store does not change until you publish.
 3. [Create the plant metafields](metafields.md) and fill them in for your products.
 4. In the theme editor, pick a collection in the **Featured collection** and **Planting planner** sections, and add your own image to the **Season banner**.
@@ -19,4 +19,4 @@ Almanac is a theme for plant nurseries, seed merchants, houseplant shops, kitche
 
 ## Presets
 
-Almanac includes four presets: Almanac (nurseries), Glasshouse (indoor plants), Furrow (seeds and kitchen gardens) and Posy (flowers). A preset changes colors, fonts, corner radius, header layout, season banner layout and product card style. Change it in **Theme settings**. Switching presets overwrites your color and font choices.
+Perennial includes four presets: Perennial (nurseries), Glasshouse (indoor plants), Furrow (seeds and kitchen gardens) and Garland (flowers). A preset changes colors, fonts, corner radius, header layout, season banner layout and product card style. Change it in **Theme settings**. Switching presets overwrites your color and font choices.

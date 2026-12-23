@@ -1,6 +1,6 @@
 # Plant data: the metafields to create
 
-Almanac shows when to sow, plant, enjoy flowers and receive each product. It reads this information from product metafields in the `plant` namespace. You create each metafield once for the whole store, then fill it in on each product.
+Perennial shows when to sow, plant, enjoy flowers and receive each product. It reads this information from product metafields in the `plant` namespace. You create each metafield once for the whole store, then fill it in on each product.
 
 Every field is optional. A product with an empty field simply does not show that piece of information: nothing breaks and no empty box appears.
 

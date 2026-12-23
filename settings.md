@@ -12,7 +12,7 @@ Open the theme editor and select **Theme settings** (the gear icon). The groups 
 - [Collections of the month](#collections-of-the-month)
 - [Social media](#social-media)
 
-The four presets (Almanac, Glasshouse, Furrow and Posy) set different values for many of these settings. Switching presets overwrites your color and font choices.
+The four presets (Perennial, Glasshouse, Furrow and Garland) set different values for many of these settings. Switching presets overwrites your color and font choices.
 
 ## Identity
 

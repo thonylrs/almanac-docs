@@ -1,6 +1,6 @@
 # Search
 
-Almanac offers search suggestions while shoppers type, a search page with filters and sorting, and the same filters on collection pages. Suggestions use Shopify's built-in predictive search: no app is needed. Filters are set up in the free Shopify Search & Discovery app.
+Perennial offers search suggestions while shoppers type, a search page with filters and sorting, and the same filters on collection pages. Suggestions use Shopify's built-in predictive search: no app is needed. Filters are set up in the free Shopify Search & Discovery app.
 
 ## Where shoppers search
 

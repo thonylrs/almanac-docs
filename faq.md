@@ -3,7 +3,7 @@
 ## Plant data
 
 **I have not created the plant metafields. Does the theme still work?**
-Yes. Without the `plant.*` metafields, Almanac works as a regular store, and everything that depends on plant data is left out:
+Yes. Without the `plant.*` metafields, Perennial works as a regular store, and everything that depends on plant data is left out:
 
 - product cards have no season strip and no botanical name; they keep the same height, so rows stay aligned;
 - the product page has no season calendar, growing sheet or shipping window, and the button never says Pre-order;
@@ -57,7 +57,7 @@ Only the **Centered logo** layout shows a search field, on computers. The other 
 On a gift card product, shoppers can open **Send this gift card to someone** and enter the recipient's email, name, message and sending date.
 
 **How do I show unit prices, pickup availability or color swatches?**
-Set them up in your Shopify admin. Almanac displays them automatically.
+Set them up in your Shopify admin. Perennial displays them automatically.
 
 **Which languages are included?**
 Your store's text is translated into English, French and German. The theme editor is in English and French. You can edit any wording in **Edit default theme content**.
@@ -68,4 +68,4 @@ Duplicate the theme first. Code changes are not covered by theme support and are
 ## Support
 Support covers bugs in the theme and questions about its features. Customization, app integration and update migration are not included.
 
-Contact us through the [Almanac support form](https://form.jotform.com/263366583670062). Include your store URL and, if you can, a screenshot. We reply within 2 business days.
+Contact us through the [Perennial support form](https://form.jotform.com/263366583670062). Include your store URL and, if you can, a screenshot. We reply within 2 business days.
